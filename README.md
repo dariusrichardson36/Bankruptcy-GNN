@@ -64,7 +64,7 @@ Team: Daniel Findley, Robert Hughes, Daniel Viteri, and Darius Richardson.
 
 ## How to run
 
-1. Open `CS7643_FinalProject_ForeclosureForecasters.ipynb` in [Google Colab](https://colab.research.google.com/).
+1. Open `ForeclosureForecasters.ipynb` in [Google Colab](https://colab.research.google.com/).
 2. Run all cells. The notebook installs `ucimlrepo` and `torch_geometric` and downloads the dataset.
 
 To run locally instead, install the packages in `requirements.txt` and skip the Colab-specific cells.
